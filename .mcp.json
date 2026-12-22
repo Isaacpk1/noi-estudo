@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "noi": { "type": "http", "url": "https://noi-web-nu.vercel.app/mcp" }
+  }
+}

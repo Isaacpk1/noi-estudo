@@ -1,0 +1,20 @@
+# Binários e saídas de compilação
+a.out
+*.o
+*.exe
+*.out
+build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Segredos: token de IA nunca entra neste repositório
+.env
+.env.*
+
+# Sistema e editores
+.DS_Store
+.vscode/
+.idea/
